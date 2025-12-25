@@ -389,7 +389,7 @@ acceptor(io_context, boost::asio::ip::tcp::endpoint(boost::asio::ip::tcp::v4(), 
 слушать входящие TCP-соединения на любом сетевом интерфейсе на указанном
 порту.
 
-Теперь давайте рассмотрим вызов функцию `async_accept` у `acceptor`:
+Теперь давайте рассмотрим вызов функции `async_accept` у `acceptor`:
 ```cpp
 acceptor.async_accept(*socket, [&](boost::system::error_code error) {
     std::make_shared<session>(std::move(*socket))->start();
